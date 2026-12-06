@@ -137,7 +137,7 @@ worksheet-generator/
 ## Abgrenzung
 
 - Berichte/Klientendaten: NICHT hier -- dafuer sind Berichts-Werkzeuge wie
-  [report-forge](https://github.com/ellmos-ai/report-forge) zustaendig.
+  [report-forge](https://github.com/open201miles/report-forge) zustaendig.
 - Fertiges Material: wird nicht mitgeliefert, nur synthetische Beispiele.
 
 Siehe auch: `KONZEPT.md` (Herkunft, Designentscheidungen), `README.md`

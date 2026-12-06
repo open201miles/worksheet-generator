@@ -53,5 +53,5 @@ Pseudonym/Niveau statt Name).
 ## Abgrenzung
 
 - Berichte/Klientendaten: NICHT hier (→ Berichts-Werkzeuge wie
-  [report-forge](https://github.com/ellmos-ai/report-forge)).
+  [report-forge](https://github.com/open201miles/report-forge)).
 - Fertiges Material: wird nicht mitgeliefert (nur synthetische Beispiele).

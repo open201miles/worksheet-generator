@@ -5,7 +5,7 @@
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="Lizenz: MIT"></a>
   <a href="https://www.python.org/downloads/"><img src="https://img.shields.io/badge/Python-3.10+-blue.svg" alt="Python 3.10+"></a>
-  <a href="https://github.com/ellmos-ai/worksheet-generator/actions"><img src="https://github.com/ellmos-ai/worksheet-generator/actions/workflows/tests.yml/badge.svg" alt="CI-Status"></a>
+  <a href="https://github.com/open201miles/worksheet-generator/actions"><img src="https://github.com/open201miles/worksheet-generator/actions/workflows/tests.yml/badge.svg" alt="CI-Status"></a>
   <a href="tests/"><img src="https://img.shields.io/badge/Tests-30%20passed%20%7C%20100%25-brightgreen.svg" alt="Tests: 30 bestanden"></a>
   <a href="tests/"><img src="https://img.shields.io/badge/Gepr%C3%BCft-2026--11--02-brightgreen.svg" alt="Geprüft: 2026-11-02"></a>
   <a href="#was-ist-worksheet-generator"><img src="https://img.shields.io/badge/Datenschutz-100%25%20Local--First%20(Zero%20Egress)-blue.svg" alt="Datenschutz: 100% Local-First"></a>
@@ -27,7 +27,7 @@
 > **Datenschutz & Privacy (Zero Egress):** Die Generator-Engine arbeitet vollständig offline und verarbeitet **keinerlei Klienten- oder Personendaten**—die Steuerung erfolgt ausschließlich über abstrakte Förderziele, ICF-Codes oder Schulcurricula. Einzige Ausnahme ist das optionale Hilfsskript `_tools/icf_fetch.py --who-api`, das nur auf ausdrückliche Anweisung des Nutzers ICF-Kurztitel bei der WHO-API abruft (siehe [ICF-Referenz](#icf-referenz--bring-your-own-prinzip)).
 
 > [!TIP]
-> **Ökosystem-Integration:** Funktioniert nahtlos zusammen mit anderen Tools aus dem `ellmos-ai`-Ökosystem wie [report-forge](https://github.com/ellmos-ai/report-forge) (anonymisierbare Berichts-Pipelines), [USMC](https://github.com/ellmos-ai/usmc) (Shared Agent Memory) und [ellmos-homebase-mcp](https://github.com/ellmos-ai/ellmos-homebase-mcp).
+> **Ökosystem-Integration:** Funktioniert nahtlos zusammen mit anderen Tools aus dem `ellmos-ai`-Ökosystem wie [report-forge](https://github.com/open201miles/report-forge) (anonymisierbare Berichts-Pipelines), [USMC](https://github.com/open201miles/usmc) (Shared Agent Memory) und [ellmos-homebase-mcp](https://github.com/open201miles/homebase-mcp).
 
 ---
 
@@ -191,7 +191,7 @@ Keine externen Pflicht-Abhängigkeiten—reine Python-Standardbibliothek (Python
 
 ```bash
 # Repository klonen
-git clone https://github.com/ellmos-ai/worksheet-generator.git
+git clone https://github.com/open201miles/worksheet-generator.git
 cd worksheet-generator
 
 # Paket im Entwicklungsmodus installieren
@@ -367,10 +367,10 @@ PYTHONIOENCODING=utf-8 python -m pytest tests/ -v
 ## Ökosystem & Verwandte Tools
 
 Teil des **ellmos-ai**- und **open-bricks**-Ökosystems:
-- [report-forge](https://github.com/ellmos-ai/report-forge): Anonymisierte Berichterstellung und Dokumenten-Pipelines.
-- [clirec](https://github.com/ellmos-ai/clirec): Terminal- und GUI-Demonstrationen aufzeichnen und abspielen.
-- [USMC](https://github.com/ellmos-ai/usmc): Shared Agent Memory Client für das ellmos-Ökosystem.
-- [ellmos-homebase-mcp](https://github.com/ellmos-ai/ellmos-homebase-mcp): Lokaler Speicher-, Wissens- und Swarm-Orchestrations-Server.
+- [report-forge](https://github.com/open201miles/report-forge): Anonymisierte Berichterstellung und Dokumenten-Pipelines.
+- [clirec](https://github.com/open201miles/clirec): Terminal- und GUI-Demonstrationen aufzeichnen und abspielen.
+- [USMC](https://github.com/open201miles/usmc): Shared Agent Memory Client für das ellmos-Ökosystem.
+- [ellmos-homebase-mcp](https://github.com/open201miles/homebase-mcp): Lokaler Speicher-, Wissens- und Swarm-Orchestrations-Server.
 
 ---
 

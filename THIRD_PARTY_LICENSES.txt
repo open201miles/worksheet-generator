@@ -1,5 +1,5 @@
 THIRD-PARTY LICENSES & LEVEL 1 SBOM NOTICE
-Project: ellmos-ai/worksheet-generator
+Project: open201miles/worksheet-generator
 Audited: 2026-11-02
 Repository License: MIT License (see LICENSE)
 Documentation & Full Report: THIRD_PARTY_LICENSES.md

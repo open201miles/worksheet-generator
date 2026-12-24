@@ -95,7 +95,7 @@ Development, packaging, and automated testing dependencies (`pip install ".[test
 | `INV-OUTPUT-07` | Zero-Copyleft on Output | Worksheets are exclusive property of user | User IP |
 | `INV-FORMAT-08` | Multi-Format Deterministic Export | Validated JSON, Markdown, HTML, optional DOCX | MIT / PSF-2.0 |
 | `INV-SCHEMA-09` | Strict Schema & Contract Validation | Python dataclasses & schema definitions | MIT / PSF-2.0 |
-| `INV-SLA-10` | 48h Security & Governance SLA | Committed response SLA; statutory disclaimer | § 521 BGB |
+| `INV-SLA-10` | 48h Security & Governance SLA | Targeted response SLA; statutory disclaimer | § 521 BGB |
 
 ---
 

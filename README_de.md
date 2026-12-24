@@ -6,9 +6,6 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="Lizenz: MIT"></a>
   <a href="https://www.python.org/downloads/"><img src="https://img.shields.io/badge/Python-3.10+-blue.svg" alt="Python 3.10+"></a>
   <a href="https://github.com/open201miles/worksheet-generator/actions"><img src="https://github.com/open201miles/worksheet-generator/actions/workflows/tests.yml/badge.svg" alt="CI-Status"></a>
-  <a href="tests/"><img src="https://img.shields.io/badge/Tests-30%20passed%20%7C%20100%25-brightgreen.svg" alt="Tests: 30 bestanden"></a>
-  <a href="tests/"><img src="https://img.shields.io/badge/Gepr%C3%BCft-2026--11--02-brightgreen.svg" alt="Geprüft: 2026-11-02"></a>
-  <a href="#was-ist-worksheet-generator"><img src="https://img.shields.io/badge/Datenschutz-100%25%20Local--First%20(Zero%20Egress)-blue.svg" alt="Datenschutz: 100% Local-First"></a>
   <a href="#sicherheit--system-invarianten"><img src="https://img.shields.io/badge/Rechte-RunAsInvoker-green.svg" alt="Rechte: RunAsInvoker"></a>
   <a href="https://github.com/ellmos-ai"><img src="https://img.shields.io/badge/Ecosystem-ellmos--ai-purple.svg" alt="Ökosystem: ellmos-ai"></a>
   <a href="https://github.com/open-bricks"><img src="https://img.shields.io/badge/Dachverband-open--bricks-indigo.svg" alt="Dachverband: open-bricks"></a>
@@ -37,7 +34,7 @@
 2. [Zielgruppen & Auffindbarkeit](#zielgruppen--auffindbarkeit)
 3. [Systemarchitektur & Ablauf](#systemarchitektur--ablauf)
 4. [Generierungs- & Export-Lebenszyklus](#generierungs--export-lebenszyklus)
-5. [Vergleichsmatrix gegenüber Alternativen](#vergleichsmatrix-gegenueber-alternativen)
+5. [Eigenschaften im Überblick](#vergleichsmatrix-gegenueber-alternativen)
 6. [Kernfunktionen & Zwei Generierungsmodi](#kernfunktionen--zwei-generierungsmodi)
 7. [Schnellstart & Installation](#schnellstart--installation)
 8. [Nutzung & Arbeitsablauf](#nutzung--arbeitsablauf)
@@ -156,20 +153,20 @@ sequenceDiagram
 
 ---
 
-## Vergleichsmatrix gegenüber Alternativen
+## Eigenschaften im Überblick
 
-| Kriterium / Dimension | worksheet-generator | Worksheet Crafter | ChatGPT / Cloud LLMs | Eduki / Materialportale | Ad-Hoc DOCX Vorlagen |
-|---|---|---|---|---|---|
-| **1. Datenschutz & Zero Egress** | **100 % Lokal / Offline** | Lokal (Desktop-App) | Cloud (Datenabfluss) | Cloud-Marktplatz | Lokal |
-| **2. ICF-Förderziel-Fokus** | **Nativer Parameter** | Manuell | Nur via Custom Prompt | Statisch pro PDF | Keiner |
-| **3. Maschinen-JSON-Schema** | **Standard (`schema.py`)** | Proprietär binär | Unstrukturierter Text | Keines (PDF/DOCX) | Keines |
-| **4. KI-Agenten-Integration** | **Nativ (`llms.txt`, `SKILL.md`)** | Keine | Proprietäre Web-API | Keine | Keine |
-| **5. Niveaustufen-Differenzierung** | **Automatisch (G/M/E)** | Manuell | Prompt-abhängig | Getrennte Dateien | Manuell |
-| **6. Multi-Format-Renderer** | **MD, HTML, DOCX** | PDF, eigenes Format | Nur Markdown | Meist nur PDF | Nur DOCX |
-| **7. Pflicht-Abhängigkeiten** | **0 (Python stdlib)** | C++/Qt-Installer | Cloud-Abo + API-Key | Browser / Login | MS Office Lizenz |
-| **8. Telemetrie & Accounts** | **Keine (RunAsInvoker)** | Lizenzschlüssel-Prüfung | Account & Tracking | Account & Bezahlung | Variiert |
-| **9. Lokale Kontext-Adapter** | **Ja (`curriculum_sources`)** | Keine | RAG-Server nötig | Keine | Keine |
-| **10. Lizenzmodell** | **MIT Open-Source** | Proprietär (Abonnement) | SaaS-Abonnement | Pay-per-Item | Variiert |
+| Kriterium / Dimension | worksheet-generator |
+|---|---|
+| **1. Datenschutz & Zero Egress** | **100 % Lokal / Offline** |
+| **2. ICF-Förderziel-Fokus** | **Nativer Parameter** |
+| **3. Maschinen-JSON-Schema** | **Standard (`schema.py`)** |
+| **4. KI-Agenten-Integration** | **Nativ (`llms.txt`, `SKILL.md`)** |
+| **5. Niveaustufen-Differenzierung** | **Automatisch (G/M/E)** |
+| **6. Multi-Format-Renderer** | **MD, HTML, DOCX** |
+| **7. Pflicht-Abhängigkeiten** | **0 (Python stdlib)** |
+| **8. Telemetrie & Accounts** | **Keine (RunAsInvoker)** |
+| **9. Lokale Kontext-Adapter** | **Ja (`curriculum_sources`)** |
+| **10. Lizenzmodell** | **MIT Open-Source** |
 
 ---
 

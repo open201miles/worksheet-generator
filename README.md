@@ -6,9 +6,6 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License: MIT"></a>
   <a href="https://www.python.org/downloads/"><img src="https://img.shields.io/badge/Python-3.10+-blue.svg" alt="Python 3.10+"></a>
   <a href="https://github.com/open201miles/worksheet-generator/actions"><img src="https://github.com/open201miles/worksheet-generator/actions/workflows/tests.yml/badge.svg" alt="CI Status"></a>
-  <a href="tests/"><img src="https://img.shields.io/badge/Tests-30%20passed%20%7C%20100%25-brightgreen.svg" alt="Tests: 30 passed"></a>
-  <a href="tests/"><img src="https://img.shields.io/badge/Verified-2026--11--02-brightgreen.svg" alt="Verified: 2026-11-02"></a>
-  <a href="#why-worksheet-generator"><img src="https://img.shields.io/badge/Privacy-100%25%20Local--First%20(Zero%20Egress)-blue.svg" alt="Privacy: 100% Local-First"></a>
   <a href="#security--system-invariants"><img src="https://img.shields.io/badge/Privileges-RunAsInvoker-green.svg" alt="Privileges: RunAsInvoker"></a>
   <a href="https://github.com/ellmos-ai"><img src="https://img.shields.io/badge/Ecosystem-ellmos--ai-purple.svg" alt="Ecosystem: ellmos-ai"></a>
   <a href="https://github.com/open-bricks"><img src="https://img.shields.io/badge/Umbrella-open--bricks-indigo.svg" alt="Umbrella: open-bricks"></a>
@@ -37,7 +34,7 @@
 2. [Target Personas & Discoverability](#target-personas--discoverability)
 3. [Architecture & System Flow](#architecture--system-flow)
 4. [Generation & Export Lifecycle](#generation--export-lifecycle)
-5. [Comparative Matrix vs. Alternatives](#comparative-matrix-vs-alternatives)
+5. [At a glance](#at-a-glance)
 6. [Core Capabilities & Dual Modes](#core-capabilities--dual-modes)
 7. [Getting Started & Installation](#getting-started--installation)
 8. [Usage & Workflow](#usage--workflow)
@@ -156,20 +153,21 @@ sequenceDiagram
 
 ---
 
-## Comparative Matrix vs. Alternatives
+<a id="comparative-matrix-vs-alternatives"></a>
+## At a glance
 
-| Feature / Dimension | worksheet-generator | Worksheet Crafter | ChatGPT / Cloud LLMs | Eduki / Material Portals | Ad-Hoc DOCX Templates |
-|---|---|---|---|---|---|
-| **1. Privacy & Zero Egress** | **100% Local / Offline** | Local Desktop App | Cloud (External Egress) | Cloud Marketplace | Local |
-| **2. ICF Goal Integration** | **Native Parameter** | Manual text only | Prompt-dependent | Static / Rare | None |
-| **3. Machine Schema Contract** | **Standard JSON (`schema.py`)** | Proprietary binary | Unstructured text | None (PDF/DOCX) | None |
-| **4. AI Agent Pipeline Ready** | **Native (`llms.txt`, `SKILL.md`)** | None | Web API only | None | None |
-| **5. Tiered Differentiation** | **Automatic (G/M/E)** | Manual layout | Prompt-dependent | Separate files | Manual |
-| **6. Multi-Format Rendering** | **MD, HTML, DOCX** | PDF, proprietary | Markdown only | PDF primarily | DOCX only |
-| **7. Mandatory Dependencies** | **Zero (Python stdlib)** | Native C++/Qt runtime | Cloud subscription | Web browser / login | MS Office license |
-| **8. Telemetry & User Accounts** | **None (RunAsInvoker)** | License validation | Mandatory account | Mandatory account | None |
-| **9. Extensible Context Adapters** | **Yes (`curriculum_sources`)** | None | RAG pipeline needed | None | None |
-| **10. License Model** | **MIT Open-Source** | Commercial Subscription | SaaS Subscription | Pay-per-item | Proprietary |
+| Feature / Dimension | worksheet-generator |
+|---|---|
+| **1. Privacy & Zero Egress** | **100% Local / Offline** |
+| **2. ICF Goal Integration** | **Native Parameter** |
+| **3. Machine Schema Contract** | **Standard JSON (`schema.py`)** |
+| **4. AI Agent Pipeline Ready** | **Native (`llms.txt`, `SKILL.md`)** |
+| **5. Tiered Differentiation** | **Automatic (G/M/E)** |
+| **6. Multi-Format Rendering** | **MD, HTML, DOCX** |
+| **7. Mandatory Dependencies** | **Zero (Python stdlib)** |
+| **8. Telemetry & User Accounts** | **None (RunAsInvoker)** |
+| **9. Extensible Context Adapters** | **Yes (`curriculum_sources`)** |
+| **10. License Model** | **MIT Open-Source** |
 
 ---
 

@@ -114,6 +114,6 @@ Development, packaging, and automated testing dependencies (`pip install ".[test
 
 Die Bereitstellung dieser Software erfolgt als unentgeltliche Open-Source-Leistung gemäß deutschem Recht (§ 521 BGB - Gefälligkeitsrecht / unentgeltliche Zuwendung). Die Haftung ist auf Vorsatz und grobe Fahrlässigkeit beschränkt. Es wird keine Gewähr für Mängelfreiheit oder unterbrechungsfreie Funktionsfähigkeit übernommen.
 
-Vulnerability reports received via GitHub Security Advisories or issues are acknowledged within 48 hours, triaged within 5 business days, and coordinated through responsible disclosure (`INV-SLA-10`).
+We aim to acknowledge vulnerability reports received via GitHub Security Advisories or issues within 48 hours, to triage them within 5 business days, and to coordinate them through responsible disclosure (`INV-SLA-10`).
 
 Sensitive input and output require user review. The generator does not reject or anonymize personal data in free-text fields.

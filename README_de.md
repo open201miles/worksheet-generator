@@ -153,6 +153,7 @@ sequenceDiagram
 
 ---
 
+<a id="vergleichsmatrix-gegenueber-alternativen"></a>
 ## Eigenschaften im Überblick
 
 | Kriterium / Dimension | worksheet-generator |

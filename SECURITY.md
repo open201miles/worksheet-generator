@@ -27,6 +27,6 @@ If you find a security vulnerability, please report it responsibly:
 
 ## Response SLA & Invariants
 
-- **INV-SLA-10 (48-Hour Response SLA):** You will receive an initial response and acknowledgment of your report within 48 hours.
-- **INV-SLA-09 (5-Day Vulnerability Triage):** Full vulnerability verification, severity assessment, and mitigation plan within 5 business days.
+- **INV-SLA-10 (48-Hour Response SLA):** We aim to send an initial response and acknowledgment of your report within 48 hours.
+- **INV-SLA-09 (5-Day Vulnerability Triage):** We aim to verify the report, assess its severity and plan the fix within 5 business days.
 - **Coordinated Disclosure:** We kindly request allowing a reasonable remediation window before any public disclosure.
